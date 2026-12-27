@@ -11,9 +11,9 @@ Seif prohibits adding or running tests across his platforms. Do not create, rest
 **Repository:** `s-os-agency/s-crawler`  
 **Accountable role (proposed, not a staffed assignment):** Browser & Crawling Engineer  
 **Disposition:** ACTIVATE.  
-**Authoritative checklist:** [Exact Completion Gates](https://docs.google.com/spreadsheets/d/1MMk4Tx0k5rS7e_vOIFg-Dg022VEqXsdwqHibT9-3uOI/edit#gid=20261034), filter Portfolio # 1.  
+**Authoritative checklist:** [Work Evidence — 16](https://docs.google.com/spreadsheets/d/1MMk4Tx0k5rS7e_vOIFg-Dg022VEqXsdwqHibT9-3uOI/edit#gid=20261034), filter Portfolio # 1.  
 **Release truth:** [Release Status — 16](https://docs.google.com/spreadsheets/d/1MMk4Tx0k5rS7e_vOIFg-Dg022VEqXsdwqHibT9-3uOI/edit#gid=20261035).  
-**Evidence gate:** `NOT VERIFIED — NO PRODUCTION LAUNCH CLAIM`.
+**Recorded deployment status:** `NOT VERIFIED — NO PRODUCTION LAUNCH CLAIM`.
 
 ### Mission
 Complete the existing implementation, integrate it into canonical S/Agency operations, verify live behavior with allowed evidence, then complete the authorized release using direct deployment and live-operation evidence. Request approval only for a specific action outside existing authorization.
@@ -22,12 +22,12 @@ Complete the existing implementation, integrate it into canonical S/Agency opera
 1. Inspect current source, deployment manifests, README, application entrypoints, GitHub history, existing service owner, and dependencies. Reuse working components; do not generate a replacement project or duplicate service.
 2. Follow the owner policy above: **do not create, expand, or execute test suites or test commands**. For acceptance statements mentioning tests, use permissible non-test verification: inspect implementations and diffs, compile/build only if permitted, observe actual runtime behavior and HTTP outcomes, inspect deployment receipts/logs and persisted records, and clearly mark any unavailable check **NOT VERIFIED**. Do not call a validation a passed test.
 3. Use the following work items to track evidence, respecting actual dependencies. Continue independent authorized work without waiting for unrelated items. Commit small reversible changes with clear messages. Never call documentation, a demo or a plan a production deployment.
-4. For each applicable acceptance criterion, retain source URL/commit, environment, timestamp, actual runtime or configuration output, reviewer/actor, and any authorization boundary. Mark it `VERIFIED` **only when** the evidence and verification timestamp establish that the acceptance condition is satisfied. Otherwise state exactly what remains incomplete. Updating `Exact Completion Gates` is administrative follow-up, not a prerequisite for independent authorized work.
+4. For each applicable acceptance criterion, retain source URL/commit, environment, timestamp, actual runtime or configuration output, reviewer/actor, and any authorization boundary. Mark it `VERIFIED` **only when** the evidence and verification timestamp establish that the acceptance condition is satisfied. Otherwise state exactly what remains incomplete. `Work Evidence — 16` is an informational record only; it is not a prerequisite for independent authorized work.
 5. For live releases, retain both the deployed build SHA and an externally observable live action/receipt; for references or superseded repositories, close with preservation/consolidation evidence rather than forcing deployment.
 6. Do not fabricate customers, revenue, contact authorization, successful payments or settlement. A CRM opportunity is not a verified customer; PayPal and Ziina remain unverified until account ownership, provider-authoritative transaction evidence and relevant currency are confirmed. Never write secrets into GitHub, logs or the sheet.
 7. Continue authorized reversible work without routine approval queues. When a genuine production identity, live credential, paid-service, destructive action, or owner authority decision is necessary, identify that exact blocker; no assumed permission from silence. Never falsely mark launch complete.
 
-### Ordered completion gates
+### Implementation work items — run independently
 
 **1.1 — SOURCE**  
 Action: Pin dependencies and confirm runnable Python/Flask/Playwright entrypoint; install the browser runtime in an isolated working environment.  
@@ -67,12 +67,12 @@ Required disposition: `OPEN` until independently proven by immutable evidence.
 ### Exact stopping / handoff condition
 Report completion of the requested outcome only with direct evidence for its applicable acceptance criteria. A workbook formula, proposed reviewer or unrelated sales item must not create a new approval wait.
 
-**Documentation of these instructions is not completion of the gates.** Signed execution evidence must identify the implementing agent only for work actually done.
+**Documentation is not an execution result.** Signed execution evidence must identify the implementing agent only for work actually done.
 
 
-## Specialist execution assignment (31 October 2026)
+## Implementation reference (31 October 2026; historical)
 
-Read and follow [docs/AGENT_EXECUTION.md](docs/AGENT_EXECUTION.md) for this repository's assigned ChatGPT/Grok/Gemini lead, independent reviewer, exact numbered completion gates, evidence handling and closure condition. **The existing owner ban on adding/running tests remains controlling.** Agent assignment is a plan until the external agent is actually dispatched; a documentation change alone is not execution or approval.
+Consult [docs/AGENT_EXECUTION.md](docs/AGENT_EXECUTION.md) as reference for this repository's assigned ChatGPT/Grok/Gemini lead, independent reviewer, implementation notes and evidence references. **The existing owner ban on adding/running tests remains controlling.** Agent assignment is a plan until the external agent is actually dispatched; a documentation change alone is not execution or approval.
 
 
 ## Seif's instruction — 1 November 2026
@@ -90,3 +90,5 @@ Carry the authorized task through to its requested result. Fill in records while
 Use existing authorized access. Do not broaden permissions, disclose credentials or infer approval from silence. If a necessary fact is missing, retrieve it from available sources first. If one action still needs owner input, identify the exact action and continue independent authorized work.
 
 Inspect source and saved changes for documentation work. For a live release, also inspect the provider's deployment result and the running service. Keep source changes, deployment and observed operation as separate facts. Do not add or run software test suites. Record the actual improvement, its evidence and the executing agent. Administrative records may follow execution; they do not create another approval queue.
+
+Work items are independent unless the implementation has a real technical dependency. Execute authorized work now, publish usable scope first, and repair unrelated or non-blocking issues in parallel. The evidence record is informational and does not authorize, delay, or determine a release. Report only the observed outcome; do not represent an unavailable feature as working.
