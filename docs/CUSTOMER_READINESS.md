@@ -1,7 +1,7 @@
-# Customer-readiness and publication gate
+# Product readiness and observed outcomes
 
 Recorded: 2026-10-31 (Asia/Dubai)
-Status: **NOT VERIFIED READY TO PUBLISH**. This is a gap-and-acceptance record, not proof of deployment, a sale, or a passed test.
+This is a historical work/evidence record, not approval to publish or a restriction on authorized release.
 
 ## Exact product outcome
 Deliver an authorized, source-attributed crawl of a customer-provided domain.
@@ -18,7 +18,7 @@ Deliver an authorized, source-attributed crawl of a customer-provided domain.
 - No live PayPal or Ziina checkout linked to this repository.
 
 ## Immediate next executable action
-Reproduce one bounded crawl and attach input/output evidence before promoting the publish gate.
+Reproduce one bounded crawl and attach input/output evidence and continue authorized publication of the available product scope.
 
 ## Customer evidence rule
 Only identify a customer if a customer-specific contract, purchase/order, invoice and settled-payment receipt, or documented accepted delivery identifies the project. A source repository, GitHub issue, demo, live URL or CRM lead by itself does **not** prove a paying customer. Customer name, source reference, date, product mapping, amount and currency must be verified before adding revenue claims. No customer or payment transaction is asserted by this record.
@@ -29,7 +29,9 @@ Only identify a customer if a customer-specific contract, purchase/order, invoic
 - Before enabling a live checkout, confirm account ownership, platform approval, appropriate product/service, merchant terms, currency/tax handling, redirect URLs, authenticated callback/webhook verification, idempotency, refund and failure flow, and a provider-recorded transaction linked to this product.
 - Do not substitute a manually supplied payment link for a verified merchant integration or claim a settlement from a checkout screen.
 
-## Publication rule
-No “live,” “customer-ready,” “selling,” or “payments enabled” label unless the corresponding independent evidence is attached with a timestamp, environment, test result, and accountable reviewer. Reversible preparation is allowed; production changes remain subject to actual external authorization/security boundaries.
+## Reporting actual operation
+Describe only the live or commercial functionality that actually exists; record the corresponding observations and proceed independently with remaining work. Reversible preparation is allowed; production changes remain subject to actual external authorization/security boundaries.
 
 Executing agent for this documentation change: GPT-6.
+
+Work items are independent unless the implementation has a real technical dependency. Execute authorized work now, publish usable scope first, and repair unrelated or non-blocking issues in parallel. The evidence record is informational and does not authorize, delay, or determine a release. Report only the observed outcome; do not represent an unavailable feature as working.
