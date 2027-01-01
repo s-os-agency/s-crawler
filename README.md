@@ -1,5 +1,8 @@
 # Crawler
 
+[MotionSites showcase (HTML)](./showcase.html) — interactive repository front door.
+
+
 > **Evidence-aware cross-estate crawling for live discovery, source history, depth, and product-state evidence.**
 
 Crawler turns crawling into an inspectable evidence workflow:
